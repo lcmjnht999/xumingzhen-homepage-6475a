@@ -11,7 +11,7 @@ create table if not exists public.feedback (
   device      text,                                    -- 本条反馈针对的设备
   message     text not null,                           -- 反馈内容（必填）
   version     text,                                    -- 提交时自动附带的网站版本
-  created_at  timestamptz not null default now()       -- 提交时间，默认当前时间
+  created_at  timestamptz not null default current_timestamp  -- 提交时间，默认当前时间
 );
 
 -- 2) 开启行级安全（RLS）：默认拒绝一切，必须显式写策略

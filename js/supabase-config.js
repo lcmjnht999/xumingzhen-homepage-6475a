@@ -15,8 +15,8 @@
    Supabase → Project Settings → API 里复制到的真实值。
    ========================================================= */
 
-window.SUPABASE_URL = "https://YOUR-PROJECT-REF.supabase.co";
-window.SUPABASE_PUBLISHABLE_KEY = "YOUR-PUBLISHABLE-KEY";
+window.SUPABASE_URL = "https://incjohmumdgnigyusecu.supabase.co";
+window.SUPABASE_PUBLISHABLE_KEY = "sb_publishable_Hmum1CymN2A9hD2wfJHXYQ_3pnywARX";
 
 /* 当前网站版本号：提交反馈时会自动附带，方便 V4 阶段按版本分析反馈。
    每次发布新版本时改这里即可，例如 "V1" → "V2" → "V3"。 */
