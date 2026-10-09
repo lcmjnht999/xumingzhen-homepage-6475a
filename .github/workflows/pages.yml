@@ -1,12 +1,13 @@
 # 把纯静态站点自动发布到 GitHub Pages
-# 触发方式：推送到 main 分支，或在 Actions 页面手动 Run workflow
-# 使用前请到仓库 Settings → Pages → Source 选择 "GitHub Actions"
+# 默认只手动触发（workflow_dispatch），避免与「Deploy from a branch」冲突出现失败。
+# 若想改用 Actions 自动部署：把仓库 Settings → Pages → Source 设为 "GitHub Actions"，
+# 再取消下面 push 一行的注释即可。
 
 name: Deploy static site to Pages
 
 on:
-  push:
-    branches: [main]
+  # push:
+  #   branches: [main]
   workflow_dispatch:
 
 permissions:
