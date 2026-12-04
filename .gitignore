@@ -12,6 +12,15 @@ desktop.ini
 # 保险：绝不提交任何密钥 / 密码 / 环境文件
 .env
 .env.*
+!.env.example
 *.secret
 *.pem
 secrets*.json
+
+# 本地测试产物
+twin-eval-*.json
+
+wrangler.toml
+.vercelignore
+public/
+worker/
